@@ -99,6 +99,7 @@
 \counterwithin{figure}{section}
 \counterwithin{table}{section}
 \counterwithin{equation}{section}
+\counterwithin{listing}{section}
 
 % full baselineskip seemed too large
 \titlespacing{\section}{0pt}{0.5\baselineskip}{0.5\baselineskip}
@@ -117,6 +118,10 @@
 
 \DefineBibliographyStrings{latvian}{references = {Izmantotā literatūra un avoti}}
 \addto\captionslatvian{\renewcommand{\figurename}{att.}}
+\addto\captionslatvian{\renewcommand{\listingscaption}{koda frag.}}
+
+% code blocks
+\setminted{fontsize=\small}
 
 % sections always on new page
 % phantomsection to fix unnumbered section links
@@ -130,6 +135,7 @@
 \renewcommand{\thefigure}{\arabic{section}.\arabic{figure}.}
 \renewcommand{\thetable}{\arabic{section}.\arabic{table}.}
 \renewcommand{\theequation}{\arabic{section}.\arabic{equation}.}
+\renewcommand{\thelisting}{\arabic{section}.\arabic{listing}.}
 
 \renewcommand{\cftsecleader}{\cftdotfill{\cftdotsep}}
 \renewcommand{\cftsecfont}{\normalfont}
