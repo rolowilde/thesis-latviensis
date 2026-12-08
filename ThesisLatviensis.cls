@@ -108,7 +108,7 @@
 
 \titleformat{\section}[block]{\centering\large}{\thesection}{1em}{\MakeUppercase}
 \titleformat{\subsection}[block]{\normalsize\bfseries}{\thesubsection}{1em}{}
-\titleformat{\subsubsection}[block]{\normalsize\bfseries}{\thesubsection}{1em}{}
+\titleformat{\subsubsection}[block]{\normalsize\bfseries}{\thesubsubsection}{1em}{}
 
 % compact table of contents
 \setlength{\cftbeforesecskip}{0.25\baselineskip}
