@@ -47,7 +47,8 @@
     pdfsubject={\@title},
     pdftitle={\@title},
     pdfauthor={\@author},
-    pdfkeywords={\@keywords}
+    pdfkeywords={\@keywords},
+    hidelinks
 }}
 
 \RequirePackage{babel}          % internationalization
